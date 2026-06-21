@@ -11,6 +11,8 @@
 | PostgreSQL debug support | ⚪ Pending |
 | UI framework Vue upgrade to 3.6 | 🟡 3.5 Vapor testing 🔴 Many issues, paused; waiting for 3.6 release |
 | Multi-tab pages | ⚪ Pending |
+| Windows/Linux pop menu UX improvements (custom implementation replacing native menus) ⚪ Pending |
+
 
 ## DataGrid
 
