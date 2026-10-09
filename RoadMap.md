@@ -20,7 +20,7 @@
 |------|--------|
 | Add DataGrid query history | ⚪ Pending |
 | Add DataGrid master-detail & foreign key associations | ⚪ Pending |
-| DataGrid performance optimization | ⚪ Pending |
+| DataGrid performance optimization | 🟢 finish |
 
 ## Model Graph
 
